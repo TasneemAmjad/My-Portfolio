@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <style>
+      /* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 4rem 2rem;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    background: rgba(2, 34, 103, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li { margin-left: 2rem; }
+
+.nav-links a {
+    text-decoration: none;
+    color: #b0cbf0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: #032f42; }
+
+/* Hero */
+.hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+}
+
+.hero h1 { font-size: clamp(2.5rem, 8vw, 4rem); }
+.highlight { color: #69c0e9; }
+
+.btn {
+    background: #04445b;
+    color: #e4e8f2;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+/* About Section */
+.about-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.image-box {
+    width: 280px;
+    height: 320px;
+    border: 3px solid #093c52;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.skill-tag {
+    background: rgba(56, 189, 248, 0.1);
+    color: #042635;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-right: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+/* Projects Grid - FIXED */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: #fafafa;
+    border-radius: 12px;
+    overflow: hidden; /* Image corners fixed */
+    border: 1px solid #1467db;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: #38bdf8;
+}
+
+.project-img-container {
+    width: 100%;
+    height: 180px;
+}
+
+.project-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-content h3 { margin-bottom: 0.5rem; }
+.card-content p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-link-btn {
+    align-self: flex-start;
+    color: #126e96;
+    text-decoration: none;
+    border: 1px solid #38bdf8;
+    padding: 5px 15px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.project-link-btn:hover {
+    background: #38bdf8;
+    color: #02091b;
+}
+
+/* Contact & Footer */
+.contact-section { text-align: center; padding: 5rem 0; }
+footer { text-align: center; padding: 2rem; color: #64748b; border-top: 1px solid #1e293b; }
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .about-wrapper { flex-direction: column; text-align: center; }
+}
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DevPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Hi, I'm <span class="highlight">Tasneem Amjad</span></h1>
+        <p>Frontend Developer & UI Designer</p>
+        <a href="#projects" class="btn"> My Work</a>
+    </header>
+
+    <section id="about" class="container">
+        <div class="about-wrapper">
+            <div class="about-image">
+                <!-- <div class="image-box">
+                    <img src="assets/images/fatimaa.jpeg" alt="Profile" class="profile-img">
+                </div> -->
+            </div>
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">About Me</h2>
+                <p>Hello! I'm a passionate <strong>Web Developer</strong> who loves turning complex problems into
+                    simple, beautiful, and intuitive designs. My goal is to build fast, scalable web applications that
+                    provide a seamless user experience.</p>
+                <p style="margin-top: 1rem;">
+                    I enjoy staying up-to-date with the latest web technologies and constantly refining my coding
+                    standards. When I'm not coding, you'll find me exploring new design trends or working on open-source
+                    projects.
+                </p>
+                <h3 style="margin: 1.5rem 0 1rem;">My Tech Stack:</h3>
+                <div class="skills-container">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Responsive Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="https://thumbs.dreamstime.com/b/closeup-fountain-pen-text-my-story-golden-background-pen-text-my-story-121700479.jpg"
+                        alt="My-Story-Website" class="project-pic">
+                </div>
+                <div class="card-content">
+                    <h3>My-Story-Website</h3>
+                    <p>A curated look at my professional evolution. Explore the projects, collaborations, and personal challenges that define my journey in Web Development.</p>
+                    <a href="https://TasneemAmjad.github.io/My-Story-Website/" target="_blank" class="project-link-btn">Live
+                        Demo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="https://t3.ftcdn.net/jpg/09/23/24/72/360_F_923247242_cUARjUXJhPgY7pmZpqzKwNeylL7FHSIF.jpg"
+                        alt="Currency" class="project-pic">
+                </div>
+                <div class="card-content">
+                    <h3>Currency Converter</h3>
+                    <p>Real-time exchange rates with dynamic flag updates and JS.</p>
+                    <a href="https://tasneemamjad.github.io/Currency-Convertor/" target="_blank"
+                        class="project-link-btn">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="https://m.media-amazon.com/images/I/91O5GL-eZlL._AC_UY1000_.jpg"
+                        alt="Jewelry-website" class="project-pic">
+                </div>
+                <div class="card-content">
+                    <h3>Jewelry-website</h3>
+                    <p>Discover timeless elegance with us, where master craftsmanship meets exquisite gemstones. Our curated collections are designed to make every moment unforgettable, offering sophisticated pieces that become heirlooms.</p>
+                    <a href="https://TasneemAmjad.github.io/Jewelry-website/" target="_blank"
+                        class="project-link-btn">Live Demo</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <p>I'm currently looking for new opportunities. My inbox is always open!</p>
+        <a href="mailto:tasideveloper@gmail.com" class="btn-outline">Say Hello</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Tasneem Amjad. Built with HTML, CSS & JS.</p>
+    </footer>
+
+</body>
+
+</html>
